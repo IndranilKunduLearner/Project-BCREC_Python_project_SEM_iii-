@@ -4,7 +4,7 @@ A menu-driven Python simulation of a four-road intersection (N, E, S, W). It adv
 
 
 ##Features
-Round-robin signals across the four roads, skipping closed or empty ones
+Round signals across the four roads, skipping closed or empty ones
 Adaptive green time: min(60, 10 + 3 × vehicles waiting) seconds
 Emergency priority: emergency vehicles preempt the normal signal, earliest arrival first
 Starvation prevention: a road whose oldest ordinary vehicle has waited at least the threshold gets priority at the next safe opportunity
